@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FormulatrixRepositoryManager/FormulatrixRepositoryManager.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FormulatrixRepositoryManager.Tests/FormulatrixRepositoryManager.Tests.csproj" />
+  </Folder>
+</Solution>
